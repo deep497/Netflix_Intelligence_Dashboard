@@ -1,0 +1,11 @@
+# This file keeps the data/raw/ directory tracked by git.
+# Download the raw CSV datasets from Kaggle and place them here:
+#
+#   - netflix_titles.csv
+#     https://www.kaggle.com/datasets/shivamb/netflix-shows
+#
+#   - tmdb_5000_movies.csv
+#   - tmdb_5000_credits.csv
+#     https://www.kaggle.com/datasets/tmdb/tmdb-movie-metadata
+#
+# Then run:  python main.py

@@ -1,0 +1,6 @@
+# This file keeps the data/processed/ directory tracked by git.
+# cleaned_data.csv is generated automatically by running:
+#
+#   python main.py
+#
+# It does not need to be committed — it will be recreated from raw data.
